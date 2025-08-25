@@ -1,0 +1,18 @@
+[project]
+name = "universal_ai_client"
+version = "0.1.0"
+description = "Universal AI client providing unified interface for multiple LLM providers"
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.optional-dependencies]
+openai = ["openai>=0.27.0"]
+transformers = ["transformers>=4.0.0", "torch>=1.0.0"]
+claude = ["anthropic>=0.1.0"]
+redis = ["redis>=4.0.0"]
+
+tool = ["pytest", "pytest-asyncio"]
+
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
